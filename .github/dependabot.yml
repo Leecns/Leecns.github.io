@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: hexo
+    schedule:
+      interval: weekly
+    groups:
+      hexo:
+        patterns: ["hexo*"]
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: hexo
+    schedule:
+      interval: monthly

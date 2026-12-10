@@ -9,11 +9,11 @@ description:
 keywords:
 author: John Doe
 language:
-timezone:
+timezone: Asia/Shanghai
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: http://yoursite.com
+url: https://leecns.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -38,12 +38,18 @@ render_drafts: false
 post_asset_folder: false
 relative_link: false
 future: true
+syntax_highlighter: highlight.js
 highlight:
-  enable: true
   line_number: true
   auto_detect: false
-  tab_replace:
-  
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
 # Home page setting
 # path: Root path for your blogs index page. (default = '')
 # per_page: Posts displayed per page. (0 = disable pagination)
@@ -76,9 +82,4 @@ pagination_dir: page
 theme: next
 
 # Deployment
-## Docs: https://hexo.io/docs/deployment.html
-deploy:
-  type: git   
-  repo: https://github.com/Leecns/Leecns.github.io
-  branch: master
-  message:
+## 由 GitHub Actions 自动构建并发布到 master 分支，见 .github/workflows/deploy.yml
