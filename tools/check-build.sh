@@ -27,7 +27,7 @@ check "2019/06/07/Hope/index.html"        "Hope"
 check "2019/06/13/接上次杂谈/index.html"   "接上次杂谈"
 
 # 首页、归档、标签、分类
-check "index.html"
+check "index.html"                    "lang=\"en\""
 check "archives/index.html"
 check "archives/2019/05/index.html"
 check "archives/2019/06/index.html"
