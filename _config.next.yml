@@ -1,0 +1,12 @@
+# NexT 8 主题配置（覆盖 node_modules/hexo-theme-next/_config.yml 中的默认值）
+# 文档: https://theme-next.js.org/docs/getting-started/configuration
+
+# 与旧版 NexT 5 保持一致的 Muse 风格
+scheme: Muse
+
+# 旧站开启的菜单：首页、标签、分类、归档
+menu:
+  home: / || fa fa-home
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
